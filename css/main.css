@@ -1,0 +1,2 @@
+/* Global entry point. Component rules remain isolated for incremental migration. */
+@import url('./components.css');

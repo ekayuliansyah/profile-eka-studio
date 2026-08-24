@@ -1,0 +1,17 @@
+{
+  "sandbox.label": "QA Sandbox / Optional",
+  "sandbox.title": "Find the flaw.<br><em>Think like QA.</em>",
+  "sandbox.intro": "Unlock a tiny simulated release and inspect what feels wrong. Every finding opens the report I would send to the team.",
+  "sandbox.toggle": "Simulate bug mode",
+  "sandbox.exit": "Exit bug mode",
+  "sandbox.status": "Sandbox idle / production view",
+  "sandbox.active": "4 injected issues / inspect the marked areas",
+  "contact.label": "05 / Contact",
+  "contact.title": "Good work starts<br>with a <em>good question.</em>",
+  "contact.intro": "Open to conversations about QA leadership, product quality, and the systems behind reliable delivery.",
+  "form.name": "Name",
+  "form.email": "Email",
+  "form.phone": "Phone",
+  "form.message": "Message",
+  "form.submit": "Send inquiry"
+}

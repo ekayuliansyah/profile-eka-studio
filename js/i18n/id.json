@@ -1,0 +1,17 @@
+{
+  "sandbox.label": "QA Sandbox / Opsional",
+  "sandbox.title": "Temukan masalahnya.<br><em>Berpikir seperti QA.</em>",
+  "sandbox.intro": "Buka simulasi rilis kecil dan periksa apa yang terasa salah. Setiap temuan akan membuka laporan yang akan saya kirim ke tim.",
+  "sandbox.toggle": "Simulasikan bug",
+  "sandbox.exit": "Keluar dari mode bug",
+  "sandbox.status": "Sandbox diam / tampilan produksi",
+  "sandbox.active": "4 bug disuntikkan / periksa area bertanda",
+  "contact.label": "05 / Kontak",
+  "contact.title": "Pekerjaan yang baik dimulai<br>dari <em>pertanyaan yang baik.</em>",
+  "contact.intro": "Terbuka untuk percakapan tentang kepemimpinan QA, kualitas produk, dan sistem di balik delivery yang andal.",
+  "form.name": "Nama",
+  "form.email": "Email",
+  "form.phone": "Telepon",
+  "form.message": "Pesan",
+  "form.submit": "Kirim inquiry"
+}
